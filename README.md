@@ -1,0 +1,2 @@
+# compatir
+barra de compartido
